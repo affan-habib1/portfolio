@@ -7,6 +7,18 @@
       content="width=device-width, initial-scale=1, shrink-to-fit=no"
       name="viewport"
     />
+    <meta name="description" content="Affan Habib — Front End Developer specializing in UI/UX, web design, and modern JavaScript development. View my portfolio, skills, and get in touch." />
+    <meta name="author" content="Affan Habib" />
+    <meta name="keywords" content="front end developer, web developer, UI/UX, portfolio, JavaScript, HTML, CSS" />
+    <!-- Open Graph -->
+    <meta property="og:title" content="Affan Habib | Front End Developer" />
+    <meta property="og:description" content="Front End Developer specializing in UI/UX, web design, and modern JavaScript development." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="personal-hotspot/images/banner.jpg" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Affan Habib | Front End Developer" />
+    <meta name="twitter:description" content="Front End Developer specializing in UI/UX, web design, and modern JavaScript development." />
     <!-- Page Title -->
     <title>Affan Habib | Front End Developer</title>
     <link href="personal-hotspot/images/favicon.ico" rel="icon" />
@@ -24,6 +36,15 @@
   </head>
   <body data-spy="scroll" data-target=".navbar" data-offset="90">
 
+    <!-- Preloader -->
+    <div class="loader-bg">
+      <div id="container">
+        <svg viewBox="0 0 100 100">
+          <circle id="spinner" cx="50" cy="50" r="45" fill="none" stroke="#dabd1d" stroke-width="3" />
+        </svg>
+      </div>
+    </div>
+
     <!-- START HEADER -->
     <header>
       <!--Navigation-->
@@ -36,9 +57,10 @@
           <ul class="slider-social toggle-btn my-0">
             <li>
               <a
-                href="javascript:void(0);"
+                href="#"
                 class="sidemenu_btn"
                 id="sidemenu_toggle"
+                aria-label="Open navigation menu"
               >
                 <span></span>
                 <span></span>
@@ -90,22 +112,22 @@
           <div class="side-footer w-100">
             <ul class="social-icons-simple">
               <li>
-                <a class="social-icon" href="javascript:void(0)"
+                <a class="social-icon" href="#" aria-label="Facebook"
                   ><i class="fab fa-facebook-f"></i>
                 </a>
               </li>
               <li>
-                <a class="social-icon" href="javascript:void(0)"
+                <a class="social-icon" href="#" aria-label="Instagram"
                   ><i class="fab fa-instagram"></i>
                 </a>
               </li>
               <li>
-                <a class="social-icon" href="javascript:void(0)"
+                <a class="social-icon" href="#" aria-label="Twitter"
                   ><i class="fab fa-twitter"></i>
                 </a>
               </li>
               <li>
-                <a class="social-icon" href="javascript:void(0)"
+                <a class="social-icon" href="#" aria-label="LinkedIn"
                   ><i class="fab fa-linkedin-in"></i>
                 </a>
               </li>
@@ -113,7 +135,7 @@
           </div>
         </div>
       </div>
-      <a id="close_side_menu" href="javascript:void(0);"></a>
+      <a id="close_side_menu" href="#"></a>
     </header>
     <!-- END HEADER -->
     <div id="pagepiling">
@@ -121,17 +143,27 @@
       <section class="section slide1 p-0" id="home">
         <div class="slider-area" id="slider-area">
           <div class="row align-items-center">
-            <!-- <div class="col-12 col-lg-6 image-order">
-                    <div class="slider-image">
-                        <img src="personal-hotspot/images/slider-img.png" alt="Slider-Image">
-                    </div>
+            <div class="col-12 col-lg-6 image-order">
+              <div class="slider-image">
+                <img src="personal-hotspot/images/slider-img.png" alt="Affan Habib - Front End Developer" />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 text-md-center text-lg-left">
+              <div class="slider-content">
+                <h1 class="main-font text-uppercase">
+                  <span class="slider-text px-2"> Hello, I am </span>
+                  <span class="d-block text-yellow"> Affan Habib.</span>
+                </h1>
+                <p class="pt-3 alt-font content-para">
+                  A passionate Front End Developer crafting modern, responsive
+                  web experiences with clean code and creative design.
+                </p>
+                <div class="mt-4">
+                  <a href="#contact" class="btn btn-medium btn-rounded btn-yellow text-capitalize scroll">Get In Touch</a>
+                  <a href="#portfolio" class="btn btn-medium btn-rounded btn-trans text-capitalize scroll ml-3">View Work</a>
                 </div>
-                <div class="col-12 col-lg-6 text-md-center text-lg-left">
-                    <div class="slider-content">
-                        <h1 class="main-font text-uppercase"><span class="slider-text px-2"> Hello, I am </span> <span class="d-block text-yellow"> Philip N Martin.</span></h1>
-                        <p class="pt-3 alt-font content-para">Lorem ipsum is simply dummy text of the printing and typesetting. Lorem Ipsum has been the industry’s standard dummy.  Lorem Ipsum has been the industry’s standard dummy.</p>
-                    </div>
-                </div> -->
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -261,7 +293,91 @@
       <!-- END SKILLS -->
       <!-- START TIMELINE -->
       <section class="section slide3 timeline-bg" id="timeline">
-   
+        <div class="container">
+          <div class="row pb-5 heading-row">
+            <div class="col-12 col-md-7">
+              <h3 class="main-font text-uppercase">
+                <span class="text-yellow d-block"> Career </span>
+                <span> Timeline </span>
+              </h3>
+              <p class="py-2 alt-font">
+                A snapshot of my professional journey and key milestones.
+              </p>
+            </div>
+            <div class="col-12 col-md-5 text-md-right pt-4 pt-md-0">
+              <h2 class="m-0 text-yellow main-font">8+</h2>
+              <p class="alt-font">Years in the Industry</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <div class="cd-horizontal-timeline">
+                <div class="timeline">
+                  <div class="events-wrapper">
+                    <div class="events">
+                      <ol>
+                        <li><a href="#0" data-date="01/01/2018" class="selected">2018</a></li>
+                        <li><a href="#0" data-date="01/01/2019">2019</a></li>
+                        <li><a href="#0" data-date="01/01/2020">2020</a></li>
+                        <li><a href="#0" data-date="01/01/2022">2022</a></li>
+                        <li><a href="#0" data-date="01/01/2024">2024</a></li>
+                      </ol>
+                      <span class="filling-line" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <ul class="cd-timeline-navigation">
+                    <li><a href="#0" class="prev inactive">Prev</a></li>
+                    <li><a href="#0" class="next">Next</a></li>
+                  </ul>
+                </div>
+                <div class="events-content">
+                  <ol>
+                    <li class="selected" data-date="01/01/2018">
+                      <div class="main-content">
+                        <h2 class="text-yellow main-font">Junior Developer</h2>
+                      </div>
+                      <div class="sub-content">
+                        <h5 class="alt-font">Started my career building responsive websites and learning modern front-end frameworks.</h5>
+                      </div>
+                    </li>
+                    <li data-date="01/01/2019">
+                      <div class="main-content">
+                        <h2 class="text-yellow main-font">Front End Developer</h2>
+                      </div>
+                      <div class="sub-content">
+                        <h5 class="alt-font">Took on larger projects, focusing on UI/UX design and single-page application development.</h5>
+                      </div>
+                    </li>
+                    <li data-date="01/01/2020">
+                      <div class="main-content">
+                        <h2 class="text-yellow main-font">Senior Developer</h2>
+                      </div>
+                      <div class="sub-content">
+                        <h5 class="alt-font">Led development teams and delivered enterprise-level web applications for global clients.</h5>
+                      </div>
+                    </li>
+                    <li data-date="01/01/2022">
+                      <div class="main-content">
+                        <h2 class="text-yellow main-font">Tech Lead</h2>
+                      </div>
+                      <div class="sub-content">
+                        <h5 class="alt-font">Directed technical strategy and mentored junior developers while shipping high-impact products.</h5>
+                      </div>
+                    </li>
+                    <li data-date="01/01/2024">
+                      <div class="main-content">
+                        <h2 class="text-yellow main-font">Freelance Consultant</h2>
+                      </div>
+                      <div class="sub-content">
+                        <h5 class="alt-font">Providing expert front-end consulting, design systems, and performance optimization services.</h5>
+                      </div>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
       <!-- END TIMELINE -->
       <!-- START PORTFOLIO -->
@@ -568,7 +684,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-1.png"
-                      alt=""
+                      alt="Sara Jones testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -595,7 +711,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-2.png"
-                      alt=""
+                      alt="Ricky Clark testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -622,7 +738,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-3.png"
-                      alt=""
+                      alt="Johnson Smith testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -649,7 +765,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-4.png"
-                      alt=""
+                      alt="Ellie Joe testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -676,7 +792,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-1.png"
-                      alt=""
+                      alt="Sara Jones testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -703,7 +819,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-2.png"
-                      alt=""
+                      alt="Ricky Clark testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -730,7 +846,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-3.png"
-                      alt=""
+                      alt="Johnson Smith testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -757,7 +873,7 @@
                   <div class="testimonial-img mt-4">
                     <img
                       src="personal-hotspot/images/testimonial-img-4.png"
-                      alt=""
+                      alt="Ellie Joe testimonial"
                     />
                   </div>
                   <div class="testimonial-tittle mt-3 mb-3">
@@ -786,11 +902,26 @@
                 <span> Lets Get In Touch </span>
               </h3>
               <p class="py-2 alt-font">
-                I am available all the time for any project acording to my
+                I am available all the time for any project according to my
                 skills.
               </p>
             </div>
-            
+            <div class="col-12 col-md-5 text-md-right pt-4 pt-md-0">
+              <ul class="list-unstyled alt-font">
+                <li class="mb-3">
+                  <i class="las la-map-marker text-yellow mr-2"></i>
+                  Dhaka, Bangladesh
+                </li>
+                <li class="mb-3">
+                  <i class="las la-envelope text-yellow mr-2"></i>
+                  affan.eatl@gmail.com
+                </li>
+                <li class="mb-3">
+                  <i class="las la-phone text-yellow mr-2"></i>
+                  +880 1XXX-XXXXXX
+                </li>
+              </ul>
+            </div>
           </div>
           <form class="contact-form" id="contact-form-data">
             <div class="row pt-3">
@@ -863,26 +994,29 @@
       <div class="slider-footer w-auto">
         <ul class="social-icons-simple">
           <li>
-            <a class="social-icon" href="javascript:void(0)"
+            <a class="social-icon" href="#" aria-label="Facebook"
               ><i class="fab fa-facebook-f"></i>
             </a>
           </li>
           <li>
-            <a class="social-icon" href="javascript:void(0)"
+            <a class="social-icon" href="#" aria-label="Instagram"
               ><i class="fab fa-instagram"></i>
             </a>
           </li>
           <li>
-            <a class="social-icon" href="javascript:void(0)"
+            <a class="social-icon" href="#" aria-label="Twitter"
               ><i class="fab fa-twitter"></i>
             </a>
           </li>
           <li>
-            <a class="social-icon" href="javascript:void(0)"
+            <a class="social-icon" href="#" aria-label="LinkedIn"
               ><i class="fab fa-linkedin-in"></i>
             </a>
           </li>
         </ul>
+      </div>
+      <div class="slider-copyright alt-font">
+        &copy; 2026 Affan Habib. All Rights Reserved.
       </div>
     </div>
     <!-- End Copyright -->

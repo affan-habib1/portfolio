@@ -70,6 +70,9 @@ $(window).on("load", function () {
                Loading Timeout
         ====================================== */
 
+    // Hide preloader
+    $('.loader-bg').fadeOut(600);
+
     $('.side-menu').removeClass('hidden');
 
 

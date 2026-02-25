@@ -602,7 +602,7 @@ header a.logo img {
 .sidemenu_btn span {
   height: 2px;
   width: 100%;
-  background: #2b2b2b;
+  background: #ffffff;
   display: block;
 }
 
@@ -867,8 +867,8 @@ header a.logo img {
    Banner
 ====================================== */
 .slider-area {
-  /* background-image: url("../images/banner.jpg"); */
-  background-color: red;
+  background-image: url("../images/banner.jpg");
+  background-color: #171717;
   height: 100vh;
   background-repeat: no-repeat;
   background-size: cover;
